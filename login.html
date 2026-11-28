@@ -28,8 +28,6 @@ body{
     min-height:100vh;
 }
 
-/* HEADER */
-
 header{
     display:flex;
     justify-content:space-between;
@@ -40,9 +38,9 @@ header{
 }
 
 .logo{
-    color:#38bdf8;
     font-size:36px;
     font-weight:bold;
+    color:#38bdf8;
 }
 
 .header-links a{
@@ -56,14 +54,12 @@ header{
     color:#38bdf8;
 }
 
-/* CONTAINER */
+/* MAIN LAYOUT */
 
 .container{
     display:flex;
-    min-height:calc(100vh - 81px);
+    min-height:calc(100vh - 80px);
 }
-
-/* LEFT */
 
 .left-panel{
     flex:1;
@@ -73,9 +69,19 @@ header{
     justify-content:center;
 }
 
+.right-panel{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+/* LEFT SIDE */
+
 .left-panel h1{
     font-size:60px;
-    margin-bottom:20px;
+    margin-bottom:15px;
 }
 
 .left-panel h2{
@@ -85,14 +91,14 @@ header{
 
 .left-panel p{
     color:#cbd5e1;
-    margin-bottom:35px;
     font-size:18px;
+    margin-bottom:35px;
 }
 
 .feature{
     margin:15px 0;
-    color:#e2e8f0;
     font-size:18px;
+    color:#e2e8f0;
 }
 
 .stats{
@@ -102,8 +108,8 @@ header{
 }
 
 .stat-number{
-    font-size:36px;
     color:#38bdf8;
+    font-size:38px;
     font-weight:bold;
 }
 
@@ -111,121 +117,98 @@ header{
     color:#94a3b8;
 }
 
-/* RIGHT */
+/* LOGIN CARD */
 
-.right-panel{
-    flex:1;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    padding:40px;
-}
-
-.login-card{
+.card{
     background:#1e293b;
     width:100%;
-    max-width:500px;
-    padding:45px;
+    max-width:550px;
+    padding:40px;
     border-radius:20px;
-    box-shadow:0 0 25px rgba(0,0,0,0.3);
+    box-shadow:0px 0px 25px rgba(0,0,0,0.3);
 }
 
-.login-card h2{
+.card h2{
     text-align:center;
     margin-bottom:10px;
 }
 
-.login-card p{
+.card-subtitle{
     text-align:center;
     color:#94a3b8;
     margin-bottom:30px;
 }
 
-label{
-    display:block;
-    margin-bottom:8px;
-    color:#e2e8f0;
+.section-title{
+    color:#38bdf8;
+    margin-bottom:15px;
+    font-size:18px;
+    font-weight:bold;
 }
 
 input{
     width:100%;
     padding:14px;
-    margin-bottom:20px;
     border:none;
     border-radius:8px;
+    margin-bottom:15px;
     font-size:15px;
 }
 
 .primary-btn{
     width:100%;
     padding:15px;
-    background:#38bdf8;
-    color:#0f172a;
     border:none;
     border-radius:10px;
+    background:#38bdf8;
+    color:#0f172a;
     font-weight:bold;
     font-size:16px;
     cursor:pointer;
-    transition:0.3s;
 }
 
 .primary-btn:hover{
-    transform:translateY(-2px);
+    opacity:0.9;
 }
 
 .secondary-btn{
     width:100%;
     padding:15px;
-    background:transparent;
     border:1px solid #38bdf8;
+    background:transparent;
     color:#38bdf8;
     border-radius:10px;
-    margin-top:15px;
     cursor:pointer;
+}
+
+.info-box{
+    background:#334155;
+    padding:12px;
+    border-radius:8px;
+    margin-top:15px;
+    color:#cbd5e1;
+    font-size:14px;
 }
 
 .divider{
     text-align:center;
-    margin:25px 0;
     color:#94a3b8;
+    margin:30px 0;
 }
 
-.links{
+.footer-links{
     text-align:center;
     margin-top:25px;
 }
 
-.links a{
+.footer-links a{
     color:#38bdf8;
     text-decoration:none;
 }
 
-.links a:hover{
+.footer-links a:hover{
     text-decoration:underline;
 }
-
-.coming-soon{
-    margin-top:30px;
-    text-align:center;
-    color:#94a3b8;
-    font-size:14px;
-}
-
-.social-buttons{
-    margin-top:15px;
-}
-
-.social-buttons button{
-    width:100%;
-    padding:12px;
-    margin-top:10px;
-    border:none;
-    border-radius:8px;
-    background:#334155;
-    color:white;
-}
-
-/* MOBILE */
 
 @media(max-width:1000px){
 
@@ -255,140 +238,156 @@ input{
 
 <header>
 
-    <div class="logo">
-        Telecom AI Hub
-    </div>
+<div class="logo">
+Telecom AI Hub
+</div>
 
-    <div class="header-links">
-        <a href="index.html">Home</a>
-        <a href="register.html">Register</a>
-    </div>
+<div class="header-links">
+<a href="index.html">Home</a>
+<a href="register.html">Password Setup</a>
+</div>
 
 </header>
 
 <div class="container">
 
-    <!-- LEFT PANEL -->
+<div class="left-panel">
 
-    <div class="left-panel">
+<h1>Welcome Back</h1>
 
-        <h1>Welcome Back</h1>
+<h2>Telecom AI Hub</h2>
 
-        <h2>Telecom AI Hub</h2>
+<p>
+Access AI/ML recommendations, benchmark comparisons
+and project history for Telecom PHY/MAC use cases.
+</p>
 
-        <p>
-            Continue your AI/ML analysis journey
-            for 4G/5G PHY and MAC Layer challenges.
-        </p>
+<div class="feature">✓ Save Projects</div>
 
-        <div class="feature">✓ Save Projects</div>
+<div class="feature">✓ Resume Previous Analyses</div>
 
-        <div class="feature">✓ Resume Previous Analyses</div>
+<div class="feature">✓ Compare Benchmark Results</div>
 
-        <div class="feature">✓ Compare Benchmark Results</div>
+<div class="feature">✓ Export Engineering Reports</div>
 
-        <div class="feature">✓ Export Engineering Reports</div>
+<div class="feature">✓ Access Personalized Dashboard</div>
 
-        <div class="feature">✓ Access Personalized Dashboard</div>
+<div class="stats">
 
-        <div class="stats">
+<div>
+<div class="stat-number">2</div>
+<div class="stat-label">Domains</div>
+</div>
 
-            <div>
-                <div class="stat-number">2</div>
-                <div class="stat-label">Domains</div>
-            </div>
+<div>
+<div class="stat-number">5+</div>
+<div class="stat-label">AI Methods</div>
+</div>
 
-            <div>
-                <div class="stat-number">5+</div>
-                <div class="stat-label">AI Methods</div>
-            </div>
+<div>
+<div class="stat-number">100+</div>
+<div class="stat-label">Future Use Cases</div>
+</div>
 
-            <div>
-                <div class="stat-number">100+</div>
-                <div class="stat-label">Future Use Cases</div>
-            </div>
+</div>
 
-        </div>
+</div>
 
-    </div>
+<div class="right-panel">
 
-    <!-- RIGHT PANEL -->
+<div class="card">
 
-    <div class="right-panel">
+<h2>Sign In</h2>
 
-        <div class="login-card">
+<div class="card-subtitle">
 
-            <h2>Sign In</h2>
+Continue with Email OTP or Password
 
-            <p>
-                Access your projects and analyses
-            </p>
+</div>
 
-            <label>Email Address</label>
+<div class="section-title">
 
-            <input
-                type="email"
-                placeholder="Enter your email">
+Continue with Email OTP
 
-            <label>Password</label>
+</div>
 
-            <input
-                type="password"
-                placeholder="Enter your password">
+<input
+type="email"
+placeholder="Enter your email address">
 
-            <button
-                class="primary-btn"
-                onclick="window.location.href='dashboard.html'">
+<input
+type="text"
+placeholder="Enter OTP">
 
-                Sign In
+<button
+class="primary-btn"
+onclick="window.location.href='dashboard.html'">
 
-            </button>
+Verify OTP
 
-            <div class="divider">
-                OR
-            </div>
+</button>
 
-            <button class="secondary-btn">
-                Continue with OTP
-            </button>
+<div class="info-box">
 
-            <div class="links">
+If this is your first time using Telecom AI Hub,
+your account will be created automatically after
+successful OTP verification.
 
-                <a href="#">
-                    Forgot Password?
-                </a>
+</div>
 
-                <br><br>
+<div class="divider">
 
-                New User?
+OR
 
-                <a href="register.html">
-                    Create Account
-                </a>
+</div>
 
-            </div>
+<div class="section-title">
 
-            <div class="coming-soon">
+Sign In with Password
 
-                Coming Soon
+</div>
 
-                <div class="social-buttons">
+<input
+type="email"
+placeholder="Email Address">
 
-                    <button>
-                        Sign in with GitHub
-                    </button>
+<input
+type="password"
+placeholder="Password">
 
-                    <button>
-                        Sign in with Google
-                    </button>
+<button
+class="secondary-btn"
+onclick="window.location.href='dashboard.html'">
 
-                </div>
+Sign In
 
-            </div>
+</button>
 
-        </div>
+<div class="footer-links">
 
-    </div>
+<br>
+
+Need a password-based account?
+
+<a href="register.html">
+
+Create Password Login
+
+</a>
+
+<br><br>
+
+<a href="#">
+
+Forgot Password?
+
+</a>
+
+</div>
+
+</div>
+
+</div>
 
 </div>
 
