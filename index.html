@@ -2,6 +2,7 @@
 <html lang="en">
 
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -46,45 +47,23 @@ header{
 
 nav{
     display:flex;
-    gap:25px;
+    gap:20px;
     align-items:center;
-}
-
-nav a{
-    color:#e2e8f0;
-    text-decoration:none;
-    font-size:17px;
-    font-weight:600;
-    transition:0.3s;
-}
-
-nav a:hover{
-    color:#38bdf8;
 }
 
 .login-btn{
     border:1px solid #38bdf8;
     padding:10px 18px;
     border-radius:8px;
+    color:white;
+    text-decoration:none;
+    font-weight:600;
     transition:0.3s;
 }
 
 .login-btn:hover{
     background:#38bdf8;
-    color:#0f172a !important;
-}
-
-.register-btn{
-    background:#38bdf8;
-    color:#0f172a !important;
-    padding:10px 18px;
-    border-radius:8px;
-    font-weight:bold;
-    transition:0.3s;
-}
-
-.register-btn:hover{
-    transform:translateY(-2px);
+    color:#0f172a;
 }
 
 /* HERO */
@@ -114,20 +93,26 @@ nav a:hover{
     color:#94a3b8;
 }
 
-.button{
-    display:inline-block;
+.hero-buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
     margin-top:40px;
+}
+
+.primary-btn{
     background:#38bdf8;
     color:#0f172a;
     text-decoration:none;
     padding:16px 36px;
     border-radius:10px;
-    font-weight:bold;
     font-size:18px;
+    font-weight:bold;
     transition:0.3s;
 }
 
-.button:hover{
+.primary-btn:hover{
     transform:translateY(-2px);
 }
 
@@ -242,11 +227,6 @@ section{
         padding:20px;
     }
 
-    nav{
-        flex-wrap:wrap;
-        justify-content:center;
-    }
-
     .hero h1{
         font-size:54px;
     }
@@ -274,18 +254,8 @@ section{
 
     <nav>
 
-        <a href="index.html">Home</a>
-
-        <a href="#">Benchmarks</a>
-
-        <a href="#">Research</a>
-
         <a href="login.html" class="login-btn">
-            Login
-        </a>
-
-        <a href="register.html" class="register-btn">
-            Register
+            Sign In
         </a>
 
     </nav>
@@ -302,12 +272,19 @@ section{
     </p>
 
     <div class="tagline">
-        Connecting Telecom Problem Statements with the Most Suitable AI Solutions.
+
+        Explore benchmark results, discover telecom AI
+        use cases and develop new PHY/MAC AI solutions.
+
     </div>
 
-    <a href="register.html" class="button">
-        Get Started
-    </a>
+    <div class="hero-buttons">
+
+        <a href="dashboard.html" class="primary-btn">
+            Continue as Guest
+        </a>
+
+    </div>
 
     <div class="stats">
 
@@ -323,7 +300,7 @@ section{
 
         <div class="stat">
             <div class="stat-number">100+</div>
-            <div class="stat-label">Future Use Cases</div>
+            <div class="stat-label">Target Use Cases</div>
         </div>
 
     </div>
@@ -390,21 +367,18 @@ section{
 
     <div class="vision">
 
-        Telecom AI Hub is building a recommendation and benchmarking
-        platform for telecom engineers, researchers and innovators.
+        Telecom AI Hub is a collaborative platform that
+        helps telecom engineers, researchers and innovators
+        explore existing AI use cases, compare benchmarking
+        results and develop new AI-driven solutions for
+        PHY and MAC layer challenges.
 
         <br><br>
 
-        Our mission is to help users identify suitable AI methodologies,
-        candidate models and benchmarking strategies before investing
-        significant time in implementation and experimentation.
-
-        <br><br>
-
-        By connecting telecom PHY/MAC challenges with modern AI
-        techniques, the platform aims to accelerate innovation,
-        improve decision making and promote knowledge sharing
-        across the telecom ecosystem.
+        By connecting telecom challenges with modern AI
+        methodologies, Telecom AI Hub aims to accelerate
+        innovation, improve decision making and promote
+        knowledge sharing across the telecom ecosystem.
 
     </div>
 
@@ -420,15 +394,17 @@ section{
 
         <ul>
 
-            <li>Submit Telecom PHY and MAC Layer Problem Statements</li>
+            <li>Explore Existing Telecom AI Use Cases</li>
+
+            <li>Explore Benchmarking Libraries</li>
+
+            <li>Create New PHY/MAC Use Case Analyses</li>
 
             <li>Receive AI Methodology Recommendations</li>
 
-            <li>Compare Multiple Candidate Models</li>
+            <li>Compare Candidate Models</li>
 
-            <li>Explore Benchmark Results Across Use Cases</li>
-
-            <li>Access Relevant Research References</li>
+            <li>Access Curated Research References</li>
 
             <li>Save Projects and Resume Work Later</li>
 
