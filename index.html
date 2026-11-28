@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -31,27 +33,52 @@ header{
 }
 
 .logo{
-    font-size:28px;
+    font-size:36px;
     font-weight:bold;
     color:#38bdf8;
 }
 
-nav {
-    display: flex;
-    gap: 30px;
-    align-items: center;
+nav{
+    display:flex;
+    gap:25px;
+    align-items:center;
 }
 
-nav a {
-    color: #e2e8f0;
-    text-decoration: none;
-    font-size: 16px;
-    font-weight: 600;
-    transition: 0.3s;
+nav a{
+    color:#e2e8f0;
+    text-decoration:none;
+    font-size:17px;
+    font-weight:600;
+    transition:0.3s;
 }
 
-nav a:hover {
-    color: #38bdf8;
+nav a:hover{
+    color:#38bdf8;
+}
+
+.login-btn{
+    border:1px solid #38bdf8;
+    padding:10px 18px;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+.login-btn:hover{
+    background:#38bdf8;
+    color:#0f172a !important;
+}
+
+.register-btn{
+    background:#38bdf8;
+    color:#0f172a !important;
+    padding:10px 18px;
+    border-radius:8px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.register-btn:hover{
+    transform:translateY(-2px);
 }
 
 .hero{
@@ -62,12 +89,12 @@ nav a:hover {
 }
 
 .hero h1{
-    font-size:64px;
+    font-size:70px;
     margin-bottom:20px;
 }
 
 .hero p{
-    font-size:24px;
+    font-size:26px;
     max-width:900px;
     margin:auto;
     color:#cbd5e1;
@@ -75,7 +102,7 @@ nav a:hover {
 
 .tagline{
     margin-top:30px;
-    font-size:18px;
+    font-size:20px;
     color:#94a3b8;
 }
 
@@ -85,39 +112,68 @@ nav a:hover {
     background:#38bdf8;
     color:#0f172a;
     text-decoration:none;
-    padding:15px 35px;
+    padding:16px 35px;
     border-radius:10px;
     font-weight:bold;
+    font-size:18px;
+}
+
+.button:hover{
+    opacity:0.9;
+}
+
+.stats{
+    margin-top:80px;
+    display:flex;
+    justify-content:center;
+    gap:100px;
+    flex-wrap:wrap;
+}
+
+.stat{
+    text-align:center;
+}
+
+.stat-number{
+    font-size:48px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+.stat-label{
+    color:#94a3b8;
+    margin-top:10px;
 }
 
 section{
-    padding:80px 40px;
+    padding:90px 40px;
 }
 
 .section-title{
     text-align:center;
-    margin-bottom:50px;
-    font-size:38px;
+    margin-bottom:60px;
+    font-size:40px;
 }
 
 .cards{
     display:flex;
     flex-wrap:wrap;
     justify-content:center;
-    gap:25px;
+    gap:30px;
 }
 
 .card{
     background:#1e293b;
     width:320px;
     border-radius:15px;
-    padding:30px;
+    padding:35px;
     text-align:center;
 }
 
 .card h3{
     color:#38bdf8;
-    margin-bottom:20px;
+    margin-bottom:25px;
+    font-size:24px;
 }
 
 .card p{
@@ -144,93 +200,146 @@ section{
 
 .roadmap li{
     margin-bottom:15px;
+    font-size:18px;
 }
 
 .footer{
     text-align:center;
-    padding:30px;
+    padding:40px;
     background:#111827;
     color:#94a3b8;
 }
 
-.login-btn {
-    border: 1px solid #38bdf8;
-    padding: 10px 18px;
-    border-radius: 8px;
-}
+@media(max-width:900px){
 
-.register-btn {
-    background: #38bdf8;
-    color: #0f172a !important;
-    padding: 10px 18px;
-    border-radius: 8px;
-    font-weight: bold;
+    header{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero h1{
+        font-size:48px;
+    }
+
+    .hero p{
+        font-size:20px;
+    }
+
 }
 
 </style>
+
 </head>
 
 <body>
 
 <header>
-    <div class="logo">Telecom AI Hub</div>
+
+    <div class="logo">
+        Telecom AI Hub
+    </div>
 
     <nav>
+
         <a href="index.html">Home</a>
-        <a href="#">Benchmark Library</a>
-        <a href="#">Knowledge Base</a>
-    
-        <a href="login.html" class="login-btn">Login</a>
-    
+
+        <a href="#">Benchmarks</a>
+
+        <a href="#">Research</a>
+
+        <a href="login.html" class="login-btn">
+            Login
+        </a>
+
         <a href="register.html" class="register-btn">
             Register
         </a>
+
     </nav>
+
 </header>
 
 <section class="hero">
+
     <h1>Telecom AI Hub</h1>
 
     <p>
-        Discover, Compare and Benchmark AI/ML Models for
-        4G/5G PHY and MAC Layer Challenges.
+        Discover, Compare and Benchmark AI/ML Models
+        for 4G/5G PHY and MAC Layer Challenges.
     </p>
 
     <div class="tagline">
         Connecting Telecom Problem Statements with the Most Suitable AI Solutions.
     </div>
 
-    <a href="#" class="button">Platform Coming Soon</a>
+    <a href="login.html" class="button">
+        Start Free Analysis
+    </a>
+
+    <div class="stats">
+
+        <div class="stat">
+            <div class="stat-number">2</div>
+            <div class="stat-label">Core Domains</div>
+        </div>
+
+        <div class="stat">
+            <div class="stat-number">5+</div>
+            <div class="stat-label">AI Methodologies</div>
+        </div>
+
+        <div class="stat">
+            <div class="stat-number">100+</div>
+            <div class="stat-label">Future Use Cases</div>
+        </div>
+
+    </div>
+
 </section>
 
 <section>
 
-    <h2 class="section-title">Platform Scope</h2>
+    <h2 class="section-title">
+        Platform Scope
+    </h2>
 
     <div class="cards">
 
         <div class="card">
+
             <h3>PHY Layer</h3>
+
             <p>
                 Channel Estimation<br><br>
                 Signal Detection<br><br>
                 CSI Feedback<br><br>
                 Beamforming
             </p>
+
         </div>
 
         <div class="card">
+
             <h3>MAC Layer</h3>
+
             <p>
                 Scheduling<br><br>
                 Resource Allocation<br><br>
                 Link Adaptation<br><br>
                 Interference Management
             </p>
+
         </div>
 
         <div class="card">
+
             <h3>AI Methodologies</h3>
+
             <p>
                 Machine Learning<br><br>
                 Deep Learning<br><br>
@@ -238,6 +347,7 @@ section{
                 Graph Learning<br><br>
                 Federated Learning
             </p>
+
         </div>
 
     </div>
@@ -246,57 +356,73 @@ section{
 
 <section>
 
-<h2 class="section-title">Our Vision</h2>
+    <h2 class="section-title">
+        Our Vision
+    </h2>
 
-<div class="vision">
+    <div class="vision">
 
-Telecom AI Hub aims to become a collaborative platform where
-telecom engineers, researchers and innovators can explore,
-compare and benchmark AI-driven solutions for PHY and MAC
-layer challenges.
+        Telecom AI Hub is building a recommendation and benchmarking
+        platform for telecom engineers, researchers and innovators.
 
-The platform will help users discover suitable AI methodologies,
-evaluate model performance and make informed technology
-choices based on benchmarking data, research insights and
-practical deployment considerations.
+        <br><br>
 
-</div>
+        Our mission is to bridge the gap between telecom PHY/MAC
+        challenges and modern AI methodologies by helping users
+        discover, compare and evaluate suitable AI solutions based
+        on technical requirements, benchmarking results and
+        research-driven insights.
+
+    </div>
 
 </section>
 
 <section>
 
-<h2 class="section-title">Future Capabilities</h2>
+    <h2 class="section-title">
+        Future Capabilities
+    </h2>
 
-<div class="roadmap">
+    <div class="roadmap">
 
-<ul>
-<li>Submit Telecom PHY/MAC Layer Problem Statements</li>
+        <ul>
 
-<li>Receive AI/ML Solution Recommendations</li>
+            <li>Submit Telecom PHY and MAC Layer Problem Statements</li>
 
-<li>Compare Multiple AI Methodologies</li>
+            <li>Receive AI Methodology Recommendations</li>
 
-<li>Benchmark Model Performance Across Use Cases</li>
+            <li>Compare Multiple Candidate Models</li>
 
-<li>Access Curated Research References</li>
+            <li>Explore Benchmark Results Across Use Cases</li>
 
-<li>Build a Community-Driven Telecom AI Knowledge Base</li>
-</ul>
+            <li>Access Relevant Research References</li>
 
-</div>
+            <li>Save Projects and Resume Work Later</li>
+
+            <li>Generate Engineering Reports</li>
+
+            <li>Build a Community-Driven Telecom AI Knowledge Repository</li>
+
+        </ul>
+
+    </div>
 
 </section>
 
 <div class="footer">
 
-© 2026 Telecom AI Hub
+    © 2026 Telecom AI Hub
 
-<br><br>
+    <br><br>
 
-Discover • Compare • Benchmark
+    Built for Telecom Engineers, Researchers and Innovators
+
+    <br><br>
+
+    Discover • Compare • Benchmark
 
 </div>
 
 </body>
+
 </html>
