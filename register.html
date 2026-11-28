@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Register | Telecom AI Hub</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:linear-gradient(
+        180deg,
+        #081225 0%,
+        #0f172a 50%,
+        #111827 100%
+    );
+    color:white;
+    min-height:100vh;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:#111827;
+    border-bottom:1px solid #1e293b;
+}
+
+.logo{
+    color:#38bdf8;
+    font-size:36px;
+    font-weight:bold;
+}
+
+.header-links a{
+    color:#cbd5e1;
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:600;
+}
+
+.container{
+    display:flex;
+    min-height:calc(100vh - 80px);
+}
+
+.left-panel{
+    flex:1;
+    padding:80px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.right-panel{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+.card{
+    background:#1e293b;
+    width:100%;
+    max-width:550px;
+    border-radius:20px;
+    padding:40px;
+}
+
+.card h2{
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.card p{
+    text-align:center;
+    color:#94a3b8;
+    margin-bottom:25px;
+}
+
+input,
+select{
+    width:100%;
+    padding:14px;
+    margin-bottom:18px;
+    border:none;
+    border-radius:8px;
+    font-size:15px;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    background:#38bdf8;
+    color:#0f172a;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.feature{
+    margin:15px 0;
+    color:#e2e8f0;
+    font-size:18px;
+}
+
+.note{
+    margin-top:30px;
+    color:#94a3b8;
+}
+
+.links{
+    text-align:center;
+    margin-top:20px;
+}
+
+.links a{
+    color:#38bdf8;
+    text-decoration:none;
+}
+
+@media(max-width:1000px){
+
+    .container{
+        flex-direction:column;
+    }
+
+    .left-panel{
+        padding:40px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+Telecom AI Hub
+</div>
+
+<div class="header-links">
+<a href="index.html">Home</a>
+<a href="login.html">Login</a>
+</div>
+
+</header>
+
+<div class="container">
+
+<div class="left-panel">
+
+<h1>Create Your Free Account</h1>
+
+<br>
+
+<div class="feature">
+✓ Save AI/ML Analyses
+</div>
+
+<div class="feature">
+✓ Resume Projects Later
+</div>
+
+<div class="feature">
+✓ Compare Benchmark Results
+</div>
+
+<div class="feature">
+✓ Export Engineering Reports
+</div>
+
+<div class="feature">
+✓ Manage up to 3 Projects
+</div>
+
+<div class="note">
+
+No account is required to explore the platform.
+
+Accounts are only required to save and manage projects.
+
+</div>
+
+</div>
+
+<div class="right-panel">
+
+<div class="card">
+
+<h2>Create Account</h2>
+
+<p>
+Join the Telecom AI Hub community
+</p>
+
+<input
+type="text"
+placeholder="Full Name">
+
+<input
+type="email"
+placeholder="Email Address">
+
+<input
+type="password"
+placeholder="Password">
+
+<input
+type="password"
+placeholder="Confirm Password">
+
+<input
+type="text"
+placeholder="Organization (Optional)">
+
+<select>
+
+<option>
+Telecom Engineer
+</option>
+
+<option>
+Researcher
+</option>
+
+<option>
+ML Engineer
+</option>
+
+<option>
+System Architect
+</option>
+
+<option>
+Student
+</option>
+
+<option>
+Product Manager
+</option>
+
+<option>
+Other
+</option>
+
+</select>
+
+<button
+onclick="window.location.href='dashboard.html'">
+
+Create Free Account
+
+</button>
+
+<div class="links">
+
+<br>
+
+Already have an account?
+
+<a href="login.html">
+Sign In
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+
+</html>
