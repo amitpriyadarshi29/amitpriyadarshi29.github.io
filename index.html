@@ -2,7 +2,6 @@
 <html lang="en">
 
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -18,10 +17,17 @@
 
 body{
     font-family:Arial, Helvetica, sans-serif;
-    background:#0f172a;
+    background:linear-gradient(
+        180deg,
+        #081225 0%,
+        #0f172a 50%,
+        #111827 100%
+    );
     color:white;
     line-height:1.6;
 }
+
+/* HEADER */
 
 header{
     display:flex;
@@ -81,20 +87,22 @@ nav a:hover{
     transform:translateY(-2px);
 }
 
+/* HERO */
+
 .hero{
     text-align:center;
-    padding:120px 20px;
+    padding:80px 20px 100px;
     max-width:1200px;
     margin:auto;
 }
 
 .hero h1{
-    font-size:70px;
-    margin-bottom:20px;
+    font-size:78px;
+    margin-bottom:25px;
 }
 
 .hero p{
-    font-size:26px;
+    font-size:28px;
     max-width:900px;
     margin:auto;
     color:#cbd5e1;
@@ -112,14 +120,15 @@ nav a:hover{
     background:#38bdf8;
     color:#0f172a;
     text-decoration:none;
-    padding:16px 35px;
+    padding:16px 36px;
     border-radius:10px;
     font-weight:bold;
     font-size:18px;
+    transition:0.3s;
 }
 
 .button:hover{
-    opacity:0.9;
+    transform:translateY(-2px);
 }
 
 .stats{
@@ -135,15 +144,16 @@ nav a:hover{
 }
 
 .stat-number{
-    font-size:48px;
+    font-size:52px;
     font-weight:bold;
     color:#38bdf8;
 }
 
 .stat-label{
     color:#94a3b8;
-    margin-top:10px;
 }
+
+/* GENERAL */
 
 section{
     padding:90px 40px;
@@ -152,7 +162,7 @@ section{
 .section-title{
     text-align:center;
     margin-bottom:60px;
-    font-size:40px;
+    font-size:42px;
 }
 
 .cards{
@@ -168,6 +178,11 @@ section{
     border-radius:15px;
     padding:35px;
     text-align:center;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
 }
 
 .card h3{
@@ -180,6 +195,8 @@ section{
     color:#cbd5e1;
 }
 
+/* VISION */
+
 .vision{
     max-width:1000px;
     margin:auto;
@@ -187,6 +204,8 @@ section{
     font-size:20px;
     color:#cbd5e1;
 }
+
+/* ROADMAP */
 
 .roadmap{
     max-width:1000px;
@@ -201,20 +220,26 @@ section{
 .roadmap li{
     margin-bottom:15px;
     font-size:18px;
+    color:#cbd5e1;
 }
+
+/* FOOTER */
 
 .footer{
     text-align:center;
-    padding:40px;
+    padding:50px;
     background:#111827;
     color:#94a3b8;
 }
+
+/* MOBILE */
 
 @media(max-width:900px){
 
     header{
         flex-direction:column;
         gap:20px;
+        padding:20px;
     }
 
     nav{
@@ -223,13 +248,16 @@ section{
     }
 
     .hero h1{
-        font-size:48px;
+        font-size:54px;
     }
 
     .hero p{
-        font-size:20px;
+        font-size:22px;
     }
 
+    .stats{
+        gap:40px;
+    }
 }
 
 </style>
@@ -269,7 +297,7 @@ section{
     <h1>Telecom AI Hub</h1>
 
     <p>
-        Discover, Compare and Benchmark AI/ML Models
+        Discover, Compare and Benchmark AI/ML Solutions
         for 4G/5G PHY and MAC Layer Challenges.
     </p>
 
@@ -277,8 +305,8 @@ section{
         Connecting Telecom Problem Statements with the Most Suitable AI Solutions.
     </div>
 
-    <a href="login.html" class="button">
-        Start Free Analysis
+    <a href="register.html" class="button">
+        Get Started
     </a>
 
     <div class="stats">
@@ -367,11 +395,16 @@ section{
 
         <br><br>
 
-        Our mission is to bridge the gap between telecom PHY/MAC
-        challenges and modern AI methodologies by helping users
-        discover, compare and evaluate suitable AI solutions based
-        on technical requirements, benchmarking results and
-        research-driven insights.
+        Our mission is to help users identify suitable AI methodologies,
+        candidate models and benchmarking strategies before investing
+        significant time in implementation and experimentation.
+
+        <br><br>
+
+        By connecting telecom PHY/MAC challenges with modern AI
+        techniques, the platform aims to accelerate innovation,
+        improve decision making and promote knowledge sharing
+        across the telecom ecosystem.
 
     </div>
 
