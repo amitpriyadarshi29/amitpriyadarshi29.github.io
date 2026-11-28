@@ -28,8 +28,6 @@ body{
     min-height:100vh;
 }
 
-/* HEADER */
-
 header{
     display:flex;
     justify-content:space-between;
@@ -66,32 +64,6 @@ header{
     border-radius:8px;
     font-weight:bold;
 }
-
-.profile-menu{
-    display:flex;
-    align-items:center;
-    gap:10px;
-    cursor:pointer;
-}
-
-.profile-avatar{
-    width:42px;
-    height:42px;
-    border-radius:50%;
-    background:#38bdf8;
-    color:#0f172a;
-    font-weight:bold;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-}
-
-.profile-name{
-    color:white;
-    font-weight:600;
-}
-
-/* HERO */
 
 .hero{
     text-align:center;
@@ -132,15 +104,13 @@ header{
     color:#94a3b8;
 }
 
-/* MAIN */
-
 .main-section{
     max-width:1300px;
     margin:auto;
     padding:20px 40px 80px;
 }
 
-/* GUEST BANNER */
+/* Guest Notice */
 
 .guest-banner{
     background:#1e293b;
@@ -152,7 +122,7 @@ header{
 
 .guest-banner h3{
     color:#38bdf8;
-    margin-bottom:12px;
+    margin-bottom:10px;
 }
 
 .guest-banner p{
@@ -166,39 +136,39 @@ header{
     font-weight:bold;
 }
 
-/* PROJECTS */
+/* Trending Use Cases */
 
-.projects-section{
+.usecase-section{
     margin-bottom:50px;
 }
 
-.projects-section h2{
+.usecase-section h2{
     margin-bottom:25px;
 }
 
-.project-cards{
+.usecase-cards{
     display:grid;
     grid-template-columns:
     repeat(auto-fit,minmax(250px,1fr));
     gap:20px;
 }
 
-.project-card{
+.usecase-card{
     background:#1e293b;
     padding:20px;
     border-radius:12px;
 }
 
-.project-card h3{
+.usecase-card h3{
     color:#38bdf8;
     margin-bottom:10px;
 }
 
-.project-card p{
+.usecase-card p{
     color:#cbd5e1;
 }
 
-/* MAIN CARDS */
+/* Main Actions */
 
 .cards{
     display:grid;
@@ -225,7 +195,7 @@ header{
 
 .card p{
     color:#cbd5e1;
-    margin-bottom:25px;
+    margin-bottom:20px;
 }
 
 .card ul{
@@ -233,8 +203,8 @@ header{
 }
 
 .card li{
-    color:#cbd5e1;
     margin-bottom:10px;
+    color:#cbd5e1;
 }
 
 .card-btn{
@@ -248,7 +218,7 @@ header{
     font-weight:bold;
 }
 
-/* USE CASES */
+/* Featured Section */
 
 .section-title{
     text-align:center;
@@ -279,7 +249,7 @@ header{
     color:#cbd5e1;
 }
 
-/* FOOTER */
+/* Footer */
 
 .footer{
     background:#111827;
@@ -287,8 +257,6 @@ header{
     padding:35px;
     color:#94a3b8;
 }
-
-/* MOBILE */
 
 @media(max-width:900px){
 
@@ -326,24 +294,6 @@ Guest User
 Sign In
 </a>
 
-<!-- Future Logged-In View -->
-
-<!--
-
-<div class="profile-menu">
-
-<div class="profile-avatar">
-AP
-</div>
-
-<div class="profile-name">
-Amit ▼
-</div>
-
-</div>
-
--->
-
 </div>
 
 </header>
@@ -355,7 +305,8 @@ Amit ▼
 <p>
 
 Explore telecom AI benchmarking, discover
-existing use cases or create a new PHY/MAC AI analysis.
+existing use cases or create a new PHY/MAC
+AI analysis.
 
 </p>
 
@@ -392,59 +343,68 @@ Guest Session
 
 You are currently exploring Telecom AI Hub as a guest.
 
-Sign in to save projects, maintain project history,
-resume analyses and export reports.
+Sign in to save analyses, maintain project history,
+resume work and export engineering reports.
 
 </p>
 
 <a href="login.html">
-
 Sign In Now
-
 </a>
 
 </div>
 
-<div class="projects-section">
+<!-- Trending Use Cases -->
+
+<div class="usecase-section">
 
 <h2>
-My Projects
+Trending Use Cases
 </h2>
 
-<div class="project-cards">
+<div class="usecase-cards">
 
-<div class="project-card">
+<div class="usecase-card">
 
 <h3>
 Massive MIMO Channel Estimation
 </h3>
 
 <p>
-Last Updated: Nov 2026
+
+Compare CNN, Transformer and Autoencoder
+approaches for channel estimation.
+
 </p>
 
 </div>
 
-<div class="project-card">
-
-<h3>
-RL Scheduling Optimization
-</h3>
-
-<p>
-Last Updated: Nov 2026
-</p>
-
-</div>
-
-<div class="project-card">
+<div class="usecase-card">
 
 <h3>
 CSI Feedback Compression
 </h3>
 
 <p>
-Last Updated: Nov 2026
+
+Explore AI techniques for reducing
+CSI feedback overhead.
+
+</p>
+
+</div>
+
+<div class="usecase-card">
+
+<h3>
+MAC Scheduling Optimization
+</h3>
+
+<p>
+
+Evaluate Reinforcement Learning methodologies
+for scheduling decisions.
+
 </p>
 
 </div>
@@ -452,6 +412,8 @@ Last Updated: Nov 2026
 </div>
 
 </div>
+
+<!-- Main Actions -->
 
 <div class="cards">
 
@@ -464,30 +426,23 @@ Explore Benchmarking & Use Cases
 <p>
 
 Browse existing telecom use cases,
-benchmark studies and AI methodology comparisons.
+benchmark studies, AI approaches
+and methodology comparisons.
 
 </p>
 
 <ul>
 
-<li>Channel Estimation</li>
-
-<li>Massive MIMO</li>
-
-<li>CSI Feedback</li>
-
-<li>Beamforming</li>
-
-<li>Scheduling</li>
-
-<li>Link Adaptation</li>
+<li>PHY Layer Benchmarks</li>
+<li>MAC Layer Benchmarks</li>
+<li>Research References</li>
+<li>AI Methodology Comparisons</li>
+<li>Model Evaluations</li>
 
 </ul>
 
 <a href="#" class="card-btn">
-
 Explore Library
-
 </a>
 
 </div>
@@ -508,24 +463,16 @@ and benchmarking insights.
 
 <ul>
 
-<li>PHY Layer Challenges</li>
-
-<li>MAC Layer Challenges</li>
-
+<li>New PHY Layer Analysis</li>
+<li>New MAC Layer Analysis</li>
 <li>AI Recommendations</li>
-
 <li>Model Comparison</li>
-
-<li>Research References</li>
-
 <li>Benchmark Reports</li>
 
 </ul>
 
 <a href="#" class="card-btn">
-
 Start Analysis
-
 </a>
 
 </div>
@@ -533,9 +480,7 @@ Start Analysis
 </div>
 
 <h2 class="section-title">
-
 Featured Use Cases
-
 </h2>
 
 <div class="recent-usecases">
@@ -543,13 +488,13 @@ Featured Use Cases
 <div class="usecase">
 
 <h3>
-Massive MIMO Channel Estimation
+Beamforming Optimization
 </h3>
 
 <p>
 
-Compare CNN, Transformer and Autoencoder
-approaches for channel estimation.
+Evaluate AI-driven beam selection and
+optimization techniques.
 
 </p>
 
@@ -558,13 +503,13 @@ approaches for channel estimation.
 <div class="usecase">
 
 <h3>
-CSI Feedback Compression
+Link Adaptation
 </h3>
 
 <p>
 
-Explore AI techniques for efficient CSI
-feedback reduction.
+Explore ML strategies for adaptive
+modulation and coding decisions.
 
 </p>
 
@@ -573,13 +518,13 @@ feedback reduction.
 <div class="usecase">
 
 <h3>
-MAC Scheduling Optimization
+Resource Allocation
 </h3>
 
 <p>
 
-Evaluate Reinforcement Learning and
-traditional scheduling approaches.
+Compare reinforcement learning and heuristic
+resource allocation methods.
 
 </p>
 
@@ -595,9 +540,9 @@ traditional scheduling approaches.
 
 <br><br>
 
-Guests can explore use cases and benchmarking.
+Guests can explore benchmarking and use cases.
 
-Sign in to save projects and resume work later.
+Sign in to save analyses and resume work later.
 
 </div>
 
